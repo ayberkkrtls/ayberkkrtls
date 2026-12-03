@@ -54,6 +54,7 @@
 | Project | What it is |
 |---|---|
 | 🛡️ **[detection-as-code](https://github.com/ayberkkrtls/detection-as-code)** | Multi-SIEM detection engineering pipeline. Sigma rules mapped to MITRE ATT&CK and unit-tested against attack and benign events, then compiled automatically to **Splunk SPL, Sentinel KQL, QRadar AQL and Elastic**. Includes an ATT&CK coverage report, a Navigator layer and CI. |
+| 🧪 **[home-soc-lab](https://github.com/ayberkkrtls/home-soc-lab)** | Laptop-sized SOC on Docker: Elastic SIEM, a simulated 13-step ransomware intrusion hidden in benign look-alike activity, and detection-as-code hunting it. Scored against ground truth in CI: **13/13 steps detected, 0 false positives**. |
 | 🪟 **[windows-log-analysis](https://github.com/ayberkkrtls/windows-log-analysis)** | Study repository on Windows Event Logs for SOC analysis and threat hunting: Event IDs, attacker footprints, detection logic and ATT&CK mapping. |
 | 📊 **[qradar-tracker](https://github.com/ayberkkrtls/qradar-tracker)** | Full-stack app (Next.js, PostgreSQL, Prisma) that lets QRadar consultants manage many customer deployments from one panel. |
 
